@@ -1,1 +1,0 @@
-This repository contains scripts and detailed information and ideas on how to run a typical RNA-Seq Analysis.
