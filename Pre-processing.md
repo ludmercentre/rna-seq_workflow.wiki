@@ -1,0 +1,1 @@
+The pre-processing steps start with data out of the sequencer (usually in fastq.gz format)
