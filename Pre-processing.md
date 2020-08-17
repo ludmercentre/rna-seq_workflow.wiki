@@ -1,1 +1,1 @@
-The pre-processing steps start with data out of the sequencer (usually in fastq.gz format)
+The pre-processing steps starts with raw sequencing data (usually in fastq.gz format)
