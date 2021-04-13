@@ -1,4 +1,4 @@
-Plan Study Outline
-Pre-processing
-Differential Expression Analysis
-Pathway Analysis
+1. [Plan Study Outline](https://github.com/ludmercentre/rna-seq_workflow/wiki/Study-Outline)
+2. [Pre-processing](https://github.com/ludmercentre/rna-seq_workflow/wiki/pre-processing)
+3. [Differential Expression Analysis](https://github.com/ludmercentre/rna-seq_workflow/wiki/de)
+4. [Pathway Analysis](https://github.com/ludmercentre/rna-seq_workflow/wiki/pathway)
