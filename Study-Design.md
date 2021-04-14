@@ -8,7 +8,7 @@ _A typical RNA-seq experiment aims to find differentially expressed genes betwee
 
 ## 1. Replicates.
 
-As a general rule, the number of biological replicates should never be below 3. In fact, 6 biological replicates is the recommend amount according to a 2016 study by Schurch et al.<sup>1</sup>
+As a general rule, the number of biological replicates should never be below 3. In fact, 6 biological replicates is the recommend amount according to a 2016 study by Schurch et al.[<sup>1</sup>](https://rnajournal.cshlp.org/content/22/6/839)
 
 The results of this study suggest the following should be considered when designing an RNA-seq experiment for DGE:
 
