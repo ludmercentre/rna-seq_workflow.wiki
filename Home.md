@@ -2,7 +2,7 @@ This repository contains scripts and detailed information and ideas on how to ru
 
 Such analysis can usually be segmented into 4 major components:
 
-1. [Plan Study Outline](https://github.com/ludmercentre/rna-seq_workflow/wiki/Study-Outline)
+1. [Plan Study Design](https://ludmercentre.github.io/rna-seq_workflow/markdown_files/study_design.html)
 2. [Pre-processing](https://github.com/ludmercentre/rna-seq_workflow/wiki/pre-processing)
 3. [Differential Expression Analysis](https://github.com/ludmercentre/rna-seq_workflow/wiki/de)
 4. [Pathway Analysis](https://github.com/ludmercentre/rna-seq_workflow/wiki/pathway)
