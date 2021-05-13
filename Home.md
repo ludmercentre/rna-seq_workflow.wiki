@@ -1,6 +1,6 @@
 This repository contains scripts and detailed information and ideas on how to run a typical bulk RNA-Seq Analysis.
 
-Such analysis can usually be segmented into 4 major components:
+Such an analysis is usually segmented into 4 major components:
 
 1. [Plan Study Design](https://ludmercentre.github.io/rna-seq_workflow/markdown_files/study_design.html)
 2. [Pre-processing](https://ludmercentre.github.io/rna-seq_workflow/markdown_files/pre_alignment_qc.html)
